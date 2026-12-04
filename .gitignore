@@ -22,3 +22,16 @@ venv.bak/
 
 # Downloaded datasets
 data/
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Raw numerical artifacts
+gradients/
+*.npy
+*.npz
+
+# Pilot experiment results
+pilot/
